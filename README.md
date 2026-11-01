@@ -18,10 +18,9 @@ ${\textsf{\color{#c33149} The}}$ ${\textsf{\color{#c33149}difference}}$ ${\texts
 ${\textsf{\color{#a8c256}I}}$ ${\textsf{\color{#a8c256}am}}$ ${\textsf{\color{#a8c256}taller}}$ 
 <h5 align="right"
 
-${\textsf{\color{#3e7bc9} Ponytown's}}$ ${\textsf{\color{#7caceb}Slingshot}}$ 
+${\textsf{\color{#f3d9b1} strawpage soon ( ≧ ⩊ ≦)}}$
 <h5 align="right"
 
-Pfp made by: me / @redngone on insta!
 
 <h5 align="right"
 
