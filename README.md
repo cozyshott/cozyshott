@@ -1,4 +1,4 @@
-<img width="435" height="160" alt="image" src="https://github.com/user-attachments/assets/97e457c7-abdb-44fd-9a0d-02d2ec3ca7b8" />
+<img width="442" height="169" alt="image" src="https://github.com/user-attachments/assets/be2ced22-56c4-4096-a9a7-4d9b0c01069b" />
 
 
 
@@ -10,14 +10,12 @@
     <tr>
       <td>
         <br>
-${\textsf{\color{#1c03fc} I'll}}$ ${\textsf{\color{#1504b5}make}}$ ${\textsf{\color{#0c026b}you}}$ ${\textsf{\color{#07013b}scream}}$ 
-         <br>
+${\textsf{\color{#c33149} The}}$ ${\textsf{\color{#c33149}difference}}$ ${\textsf{\color{#c33149}between}}$ ${\textsf{\color{#f3d9b1}me}}$ ${\textsf{\color{#c33149}and}}$ ${\textsf{\color{#c33149}a}}$ ${\textsf{\color{#f3d9b1}dog}}$ ${\textsf{\color{#c33149}is}}$          <br>
       </td>
     </tr>
     </table>
 
-${\textsf{\color{#4a010c} And}}$ ${\textsf{\color{#8a0116}I'll}}$ ${\textsf{\color{#a1021a}make}}$ ${\textsf{\color{#edcf09}you}}$ ${\textsf{\color{#cc0624}want}}$ ${\textsf{\color{#f50529}it}}$
-
+${\textsf{\color{#a8c256}I}}$ ${\textsf{\color{#a8c256}am}}$ ${\textsf{\color{#a8c256}taller}}$ 
 <h5 align="right"
 
 ${\textsf{\color{#3e7bc9} Ponytown's}}$ ${\textsf{\color{#7caceb}Slingshot}}$ 
@@ -28,19 +26,19 @@ Pfp made by: Javaxzun on TT, X, & Tumblr!
 <h5 align="right"
 
 
-${\textsf{\color{#08125c} ⋆˚꩜｡}}$ [linktree](https://linktr.ee/gpoke)
+${\textsf{\color{#c33149} ⋆˚꩜｡}}$ [linktree](https://linktr.ee/gpoke)
 
 <h5 align="right"
     
-${\textsf{\color{#f5ed07} ⋆‧°𓏲ּ𝄢}}$ [spamfollow](https://github.com/auery)
+${\textsf{\color{#f3d9b1} ⋆‧°𓏲ּ𝄢}}$ [spamfollow](https://github.com/auery)
 
 <h5 align="right"
     
-${\textsf{\color{#f50756} — ᨳଓ .}}$ [atabook](https://kinginyellow.atabook.org)
+${\textsf{\color{#a8c256} — ᨳଓ .}}$ [atabook](https://kinginyellow.atabook.org)
 
 <h5 align="right"
     
-![](https://komarev.com/ghpvc/?username=marikinonline4&color=030514&style=flat-square&label=沙)
+![](https://komarev.com/ghpvc/?username=marikinonline4&color=c33149&style=flat-square&label=沙)
 
 <table>
 
