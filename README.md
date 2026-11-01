@@ -13,18 +13,22 @@
 ${\textsf{\color{#c33149} The}}$ ${\textsf{\color{#c33149}difference}}$ ${\textsf{\color{#c33149}between}}$ ${\textsf{\color{#f3d9b1}me}}$ ${\textsf{\color{#c33149}and}}$ ${\textsf{\color{#c33149}a}}$ ${\textsf{\color{#f3d9b1}dog}}$ ${\textsf{\color{#c33149}is}}$          <br>
       </td>
     </tr>
-    </table>
+</table>
+<h5 align="left"
+
 
 ${\textsf{\color{#a8c256}I}}$ ${\textsf{\color{#a8c256}am}}$ ${\textsf{\color{#a8c256}taller}}$ 
+
+<h5 align="left"
+    
+${\textsf{\color{#93B556} ₍. .₎⟆}}$ [read b4 int rentry](https://rentry.co/pawpplepie)
+
 <h5 align="right"
 
 ${\textsf{\color{#f3d9b1} strawpage soon ( ≧ ⩊ ≦)}}$
-<h5 align="right"
-
 
 <h5 align="right"
-
-
+    
 ${\textsf{\color{#c33149} ⋆˚꩜｡}}$ [linktree](https://linktr.ee/gpoke)
 
 <h5 align="right"
