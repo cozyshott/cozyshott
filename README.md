@@ -21,7 +21,7 @@ ${\textsf{\color{#a8c256}I}}$ ${\textsf{\color{#a8c256}am}}$ ${\textsf{\color{#a
 ${\textsf{\color{#3e7bc9} Ponytown's}}$ ${\textsf{\color{#7caceb}Slingshot}}$ 
 <h5 align="right"
 
-Pfp made by: Javaxzun on TT, X, & Tumblr!
+Pfp made by: me / @redngone on insta!
 
 <h5 align="right"
 
@@ -30,7 +30,7 @@ ${\textsf{\color{#c33149} ⋆˚꩜｡}}$ [linktree](https://linktr.ee/gpoke)
 
 <h5 align="right"
     
-${\textsf{\color{#f3d9b1} ⋆‧°𓏲ּ𝄢}}$ [spamfollow](https://github.com/auery)
+${\textsf{\color{#f3d9b1} ⋆‧°𓏲ּ𝄢}}$ [spamfollow](https://github.com/marikinonline4)
 
 <h5 align="right"
     
