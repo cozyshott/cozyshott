@@ -41,7 +41,7 @@ ${\textsf{\color{#a8c256} — ᨳଓ .}}$ [atabook](https://kinginyellow.atabook
 
 <h5 align="right"
     
-![](https://komarev.com/ghpvc/?username=marikinonline4&color=c33149&style=flat-square&label=沙)
+![](https://komarev.com/ghpvc/?username=marikinonline4&color=c33149&style=flat-square&label=appleslices)
 
 <table>
 
