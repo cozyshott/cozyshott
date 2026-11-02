@@ -10,14 +10,15 @@
     <tr>
       <td>
         <br>
-${\textsf{\color{#c33149} The}}$ ${\textsf{\color{#c33149}difference}}$ ${\textsf{\color{#c33149}between}}$ ${\textsf{\color{#f3d9b1}me}}$ ${\textsf{\color{#c33149}and}}$ ${\textsf{\color{#c33149}a}}$ ${\textsf{\color{#f3d9b1}dog}}$ ${\textsf{\color{#c33149}is}}$          <br>
+${\textsf{\color{#c33149} The}}$ ${\textsf{\color{#c33149}difference}}$ ${\textsf{\color{#c33149}between}}$ ${\textsf{\color{#f3d9b1}me}}$ ${\textsf{\color{#c33149}and}}$ ${\textsf{\color{#c33149}a}}$ ${\textsf{\color{#f3d9b1}dog}}$ ${\textsf{\color{#c33149}is}}$
+        
+${\textsf{\color{#a8c256}I}}$ ${\textsf{\color{#a8c256}am}}$ ${\textsf{\color{#a8c256}taller}}$ 
+          <br>
       </td>
     </tr>
 </table>
-<h5 align="left"
 
 
-${\textsf{\color{#a8c256}I}}$ ${\textsf{\color{#a8c256}am}}$ ${\textsf{\color{#a8c256}taller}}$ 
 
 <h5 align="left"
     
