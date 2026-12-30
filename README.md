@@ -29,7 +29,7 @@ ${\textsf{\color{#75c3be} ₍. .₎⟆}}$ [read b4 int rentry](https://rentry.co
 
 <h5 align="right"
     
-${\textsf{\color{#c33149} ⋆˚꩜｡}}$ [linktree](https://linktr.ee/gpoke)
+${\textsf{\color{#ff7700} ⋆˚꩜｡}}$ [linktree](https://linktr.ee/gpoke)
 
 <h5 align="right"
     
@@ -37,11 +37,11 @@ ${\textsf{\color{#75c3be} ⋆‧°𓏲ּ𝄢}}$ [spamfollow](https://github.com/
 
 <h5 align="right"
     
-${\textsf{\color{#961c00} — ᨳଓ .}}$ [atabook](https://kinginyellow.atabook.org)
+${\textsf{\color{#f7bd6a} — ᨳଓ .}}$ [atabook](https://kinginyellow.atabook.org)
 
 <h5 align="right"
     
-![](https://komarev.com/ghpvc/?username=marikinonline4&color=c33149&style=flat-square&label=capitalists)
+![](https://komarev.com/ghpvc/?username=marikinonline4&color=bc9bc2&style=flat-square&label=trainpassengers)
 
 <table>
 
