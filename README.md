@@ -1,4 +1,4 @@
-<img width="736" height="100" alt="image" src="https://github.com/user-attachments/assets/764d34ea-507b-40c7-8553-82d0ca7e0c07" />
+<img width="360" height="200" alt="image" src="https://i.imgur.com/VZn5nO0.png" />
 
 
 
@@ -10,9 +10,9 @@
     <tr>
       <td>
         <br>
-${\textsf{\color{#c33149} I am a FUCKING business man}}$ 
+${\textsf{\color{#ff7700} you, are...}}$ 
         
-${\textsf{\color{#961c00} I do FUCKING business shit}}$ 
+${\textsf{\color{#f7bd6a} ...the only exception.}}$ 
           <br>
       </td>
     </tr>
