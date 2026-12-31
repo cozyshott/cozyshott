@@ -37,7 +37,9 @@ to be written        </div>
         
  [fisj](https://github.com/jia-baoyu)  [floatie](https://github.com/tenmou)  [ali](https://github.com/kawaiishot)
  
-[koko](https://github.com/pattyhamburgs)
+[ekko](https://github.com/pattyhamburgs) [mafi](https://github.com/metalcardbot) [dxisy](https://github.com/mega-ambler)
+
+[coco](https://github.com/doomspiredefense)
  
  + ᵐᵒʳᵉ ⁱⁿ ᶠᵒˡˡᵒʷⁱⁿᵍ ‎‎ ‎ ‎ 
 ‎ ‎ ‎ 
