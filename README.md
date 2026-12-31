@@ -35,11 +35,9 @@ to be written        </div>
         <div>
     <details> <summary> <img width="30" src="https://i.imgur.com/q1dIG7l.png" /> $\color{#ffe500}{\textsf{ˡᵒᵛᵉᵐᵃⁱˡ}}$ </summary>
         
- [fisj](https://github.com/jia-baoyu)  [floatie](https://github.com/tenmou)  [ali](https://github.com/kawaiishot)
+ [fisj](https://github.com/jia-baoyu)  [floatie](https://github.com/tenmou)  [ali](https://github.com/kawaiishot) [ekko](https://github.com/pattyhamburgs) 
  
-[ekko](https://github.com/pattyhamburgs) [mafi](https://github.com/metalcardbot) [dxisy](https://github.com/mega-ambler)
-
-[coco](https://github.com/doomspiredefense)
+[mafi](https://github.com/metalcardbot) [dxisy](https://github.com/mega-ambler) [coco](https://github.com/doomspiredefense)
  
  + ᵐᵒʳᵉ ⁱⁿ ᶠᵒˡˡᵒʷⁱⁿᵍ ‎‎ ‎ ‎ 
 ‎ ‎ ‎ 
