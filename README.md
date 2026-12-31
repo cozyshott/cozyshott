@@ -42,7 +42,17 @@ $\color{#fc4503}{\textsf{" ᴮᵘᵗ ʷʰᵉⁿ ᴵ ˡᵒᵒᵏ ᵃᵗ ʰⁱᵐ�
  </div>
         <div>
     <details> <summary>  <img width="30" src="https://i.imgur.com/JIQ3yFi.png" /> $\color{#ffe500}{\textsf{ᵐᵒʳᵉ ⁱⁿᶠᵒ}}$ </summary> 
-to be written       
+- Basic DNI.
+        
+- 16- iwec.
+  
+- I make sexual jokes, sometimes edgy humor. Iwc if you're uncomfortable with that. 
+  
+- Antisocial whenever I have no friends around, please be mindful and be patient with me.
+
+- I answer very fast depending on my mood, if you're overwhelmed by my energy, please let me know. I don't understand cues well.
+
+- Highly suggested to whisper me first, as I don't read chat often.
     </div>
         <div>
     <details> <summary> <img width="30" src="https://i.imgur.com/q1dIG7l.png" /> $\color{#ffe500}{\textsf{ˡᵒᵛᵉᵐᵃⁱˡ}}$ </summary>
