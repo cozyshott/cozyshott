@@ -17,7 +17,7 @@
 
    $\color{#f7a839}{\textsf{17-18ㅤ}}$ <img width="30" src="https://i.imgur.com/l4JqAVM.png" /> $\color{#f7a839}{\textsf{ㅤhe/they}}$
   
-   $\color{#f2ddb6}{\textsf{c+h encouraged}}$ <img width="30" src="https://i.imgur.com/JGisesd.png" />   $\color{#f2ddb6}{\textsf{whisp2int}}$ 
+   $\color{#f2ddb6}{\textsf{c+h encouragedㅤ}}$ <img width="30" src="https://i.imgur.com/JGisesd.png" />   $\color{#f2ddb6}{\textsf{ㅤwhisp2int}}$ 
 
 
 
