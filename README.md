@@ -11,7 +11,7 @@
      <tr>
       <td> <img width="150" src="https://i.imgur.com/YrxY72T.png" /> 
       </td>
-        <td>$\color{#fa721e}{\textsf{ Cozㅤ}}$ <img width="30" src="https://i.imgur.com/f5xgubz.png" />  $\color{#c2520c}{\textsf{ㅤMerror}}$
+        <td>$\color{#fa721e}{\textsf{ Cozyㅤ}}$ <img width="30" src="https://i.imgur.com/f5xgubz.png" />  $\color{#c2520c}{\textsf{ㅤMerror}}$
 ㅤ
             ㅤ
 
