@@ -32,8 +32,18 @@ $\color{#fc4503}{\textsf{" ᴮᵘᵗ ʷʰᵉⁿ ᴵ ˡᵒᵒᵏ ᵃᵗ ʰⁱᵐ�
      <td>
 <details> <summary> $\color{#fc4503}{\textsf{⠀ ⠀⠀extend ? ⠀  }}$ </summary>
  <div>
+             </div>
+        <div>
+            
+ <details> <summary> <img width="30" src="https://static.wikia.nocookie.net/saihate-station/images/e/e8/Shion_12_ahaha.png/revision/latest?cb=20240619065807" /> $\color{#ffe500}{\textsf{ˢᵖᵒᵗⁱᶠʸ ᵖˡᵃʸˡⁱˢᵗ}}$ </summary>
+     
+[contrabranded love](https://open.spotify.com/playlist/6farYLOAQUMFttTPJ0JErZ?si=ckgglsICQvi6hrzmn-MVUw)
+
+ </div>
+        <div>
     <details> <summary>  <img width="30" src="https://i.imgur.com/JIQ3yFi.png" /> $\color{#ffe500}{\textsf{ᵐᵒʳᵉ ⁱⁿᶠᵒ}}$ </summary> 
-to be written        </div>
+to be written       
+    </div>
         <div>
     <details> <summary> <img width="30" src="https://i.imgur.com/q1dIG7l.png" /> $\color{#ffe500}{\textsf{ˡᵒᵛᵉᵐᵃⁱˡ}}$ </summary>
         
@@ -50,10 +60,8 @@ to be written        </div>
 [rentry](https://rentry.co/wishyouwerestalkingme) [linktree](https://linktr.ee/gpoke)
 
 [spamfollow](https://github.com/marikinonline4) [atabook](https://kinginyellow.atabook.org)
-  </div>
+        </div>
         <div>
- <details> <summary> <img width="30" src="https://static.wikia.nocookie.net/saihate-station/images/e/e8/Shion_12_ahaha.png/revision/latest?cb=20240619065807" /> $\color{#ffe500}{\textsf{ˢᵖᵒᵗⁱᶠʸ ᵖˡᵃʸˡⁱˢᵗ}}$ </summary>
-     [contrabanded love](https://open.spotify.com/playlist/6farYLOAQUMFttTPJ0JErZ?si=A916HchlTJiUJLw-SJG3tw)
             </div>
        </td>
     </tr>
