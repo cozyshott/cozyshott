@@ -50,6 +50,10 @@ to be written        </div>
 [rentry](https://rentry.co/wishyouwerestalkingme) [linktree](https://linktr.ee/gpoke)
 
 [spamfollow](https://github.com/marikinonline4) [atabook](https://kinginyellow.atabook.org)
+  </div>
+        <div>
+ <details> <summary> <img width="30" src="https://static.wikia.nocookie.net/saihate-station/images/e/e8/Shion_12_ahaha.png/revision/latest?cb=20240619065807" /> $\color{#ffe500}{\textsf{ˢᵖᵒᵗⁱᶠʸ ᵖˡᵃʸˡⁱˢᵗ}}$ </summary>
+     [contrabanded love](https://open.spotify.com/playlist/6farYLOAQUMFttTPJ0JErZ?si=A916HchlTJiUJLw-SJG3tw)
             </div>
        </td>
     </tr>
