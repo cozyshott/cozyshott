@@ -22,7 +22,7 @@ ${\textsf{\color{#f7bd6a} ...the only exception.}}$
 
 <h5 align="left"
     
-${\textsf{\color{#75c3be} ₍. .₎⟆}}$ [read b4 int rentry](https://rentry.co/pawpplepie)
+${\textsf{\color{#75c3be} ₍. .₎⟆}}$ [read b4 int rentry](https://rentry.co/wishyouwerestalkingme)
 
 <h5 align="right"
 
