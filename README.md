@@ -9,20 +9,20 @@
   
  <table>
      <tr>
-      <td> <img width="150" src="https://i.imgur.com/YrxY72T.png" />
+      <td> <img width="150" src="https://i.imgur.com/YrxY72T.png" /> 
       </td>
         <td>$\color{#fa721e}{\textsf{ Cozyㅤ 𓉸ྀི}}$ $\color{#c2520c}{\textsf{ㅤMerror}}$
 ㅤ
             ㅤ
 
-   $\color{#f7a839}{\textsf{17-18ㅤ}}$ <img width="30" src="https://i.imgur.com/LBYMpB4.png" />$\color{#f7a839}{\textsf{ㅤhe/they}}$
+   $\color{#f7a839}{\textsf{17-18ㅤ}}$ $\color{#f7a839}{\textsf{ㅤhe/they}}$
   
-   $\color{#f2ddb6}{\textsf{𝘤*𝘩 𝘦𝘯𝘤𝘰𝘶𝘳𝘢𝘨𝘦𝘥}}$ <img width="30" src="https://i.imgur.com/JGisesd.png" />   $\color{#f2ddb6}{\textsf{whisp2int}}$ 
-
-![](https://komarev.com/ghpvc/?username=cozyshott&color=fc4503&style=flat-square&label=trainpassengers&abbreviated=true&base=7567)
+   $\color{#f2ddb6}{\textsf{c+h encouraged}}$ <img width="30" src="https://i.imgur.com/JGisesd.png" />   $\color{#f2ddb6}{\textsf{whisp2int}}$ 
 
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31mtba4g3zprlquksckopcwyrd4u&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=fa3200&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31mtba4g3zprlquksckopcwyrd4u&redirect=true)
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31mtba4g3zprlquksckopcwyrd4u&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=fa3200&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31mtba4g3zprlquksckopcwyrd4u&redirect=true) ![](https://komarev.com/ghpvc/?username=cozyshott&color=fc4503&style=flat-square&label=trainpassengers&abbreviated=true&base=7567)
+
 
 $\color{#fc4503}{\textsf{" ᴮᵘᵗ ʷʰᵉⁿ ᴵ ˡᵒᵒᵏ ᵃᵗ ʰⁱᵐ⁻⁻⁻ᵐᵉˢˢʸ, ʷᵉᵃᵏ, ᵘᵍˡⁱᵉʳ ᵗʰᵃⁿ ᵐᵉ⁻⁻⁻ᴵ ᶠᵉᵉˡ ˢᵒ ʳᵉˡⁱᵉᵛᵉᵈ. "}}$
        </td>
