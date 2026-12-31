@@ -1,61 +1,49 @@
-<img width="360" height="200" alt="image" src="https://i.imgur.com/VZn5nO0.png" />
-
-
-
-
-
+<div align="center">
 
 <table>
-<br>
     <tr>
       <td>
-        <br>
-${\textsf{\color{#ff7700} you, are...}}$ 
-        
-${\textsf{\color{#f7bd6a} ...the only exception.}}$ 
-          <br>
-      </td>
+<td> $\color{#fc4503}{\textsf{⠀  あなたが私をストーキングしてくれていたらいいのに。⠀⠀ ⠀݁⠀  ׁ 𓈄ྀི ִ  . }}$   </td>
     </tr>
-</table>
+  </table>
+  
+ <table>
+     <tr>
+      <td> <img width="150" src="https://i.imgur.com/YrxY72T.png" />
+      </td>
+        <td>$\color{#fa721e}{\textsf{ Cozyㅤ 𓉸ྀི}}$ $\color{#fa721e}{\textsf{Merror}}$
+            
+   $\color{#f7a839}{\textsf{17-18ㅤ}}$ <img width="30" src="https://i.imgur.com/LBYMpB4.png" />$\color{#f7a839}{\textsf{ㅤhe/they}}$
 
+$\color{#f2ddb6}{\textsf{𝘤*𝘩 𝘦𝘯𝘤𝘰𝘶𝘳𝘢𝘨𝘦𝘥}}$ <img width="30" src="https://i.imgur.com/JGisesd.png" />
 
-
-<h5 align="left"
-    
-${\textsf{\color{#75c3be} ₍. .₎⟆}}$ [read b4 int rentry](https://rentry.co/wishyouwerestalkingme)
-
-<h5 align="right"
-
-
-<h5 align="right"
-    
-${\textsf{\color{#ff7700} ⋆˚꩜｡}}$ [linktree](https://linktr.ee/gpoke)
-
-<h5 align="right"
-    
-${\textsf{\color{#75c3be} ⋆‧°𓏲ּ𝄢}}$ [spamfollow](https://github.com/marikinonline4)
-
-<h5 align="right"
-    
-${\textsf{\color{#f7bd6a} — ᨳଓ .}}$ [atabook](https://kinginyellow.atabook.org)
-
-<h5 align="right"
-    
-![](https://komarev.com/ghpvc/?username=cozyshott&color=bc9bc2&style=flat-square&label=trainpassengers&base=7345&abbreviated=true)
+$\color{#fc4503}{\textsf{" ᴮᵘᵗ ʷʰᵉⁿ ᴵ ˡᵒᵒᵏ ᵃᵗ ʰⁱᵐ⁻⁻⁻ᵐᵉˢˢʸ, ʷᵉᵃᵏ, ᵘᵍˡⁱᵉʳ ᵗʰᵃⁿ ᵐᵉ⁻⁻⁻ᴵ ᶠᵉᵉˡ ˢᵒ ʳᵉˡⁱᵉᵛᵉᵈ. "}}$
+       </td>
+    </tr>
+  </table>
+  
 
 <table>
+     <tr>
+<td> $\color{#fc4503}{\textsf{⠀🥩⠀⠀      私に必要なのは、たった一人だけ。⠀⠀ ⠀݁  . }}$   </td>
+      </td>
+     <td>
+<details> <summary> $\color{#fc4503}{\textsf{⠀ ⠀⠀extend ? ⠀  }}$ </summary>
+ <div>
+    <details> <summary>  <img width="30" src="https://i.imgur.com/JIQ3yFi.png" /> $\color{#ffe500}{\textsf{ᵐᵒʳᵉ ⁱⁿᶠᵒ}}$ </summary> 
+to be written        </div>
+        <div>
+    <details> <summary> <img width="30" src="https://i.imgur.com/q1dIG7l.png" /> $\color{#ffe500}{\textsf{ˡᵒᵛᵉᵐᵃⁱˡ}}$ </summary>
+to be written
+        </div>
+        <div>
+        <details> <summary> <img width="30" src="https://i.imgur.com/BgoY8eB.png" /> $\color{#ffe500}{\textsf{ˡⁱⁿᵏˢ}}$ </summary>
 
+[rentry](https://rentry.co/wishyouwerestalkingme) [[linktree](https://linktr.ee/gpoke)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+[spamfollow](https://github.com/marikinonline4) [atabook](https://kinginyellow.atabook.org)
+            </div>
+       </td>
+    </tr>
+  </table>
+</div>
