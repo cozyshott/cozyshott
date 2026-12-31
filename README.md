@@ -34,7 +34,13 @@ $\color{#fc4503}{\textsf{" ᴮᵘᵗ ʷʰᵉⁿ ᴵ ˡᵒᵒᵏ ᵃᵗ ʰⁱᵐ�
 to be written        </div>
         <div>
     <details> <summary> <img width="30" src="https://i.imgur.com/q1dIG7l.png" /> $\color{#ffe500}{\textsf{ˡᵒᵛᵉᵐᵃⁱˡ}}$ </summary>
-to be written
+        
+ @jia-baoyu  @tenmou  @kawaiishot 
+ 
+ @pattyhamburgs
+ 
+ + ᵐᵒʳᵉ ⁱⁿ ᶠᵒˡˡᵒʷⁱⁿᵍ ‎‎ ‎ ‎ 
+‎ ‎ ‎ 
         </div>
         <div>
         <details> <summary> <img width="30" src="https://i.imgur.com/BgoY8eB.png" /> $\color{#ffe500}{\textsf{ˡⁱⁿᵏˢ}}$ </summary>
