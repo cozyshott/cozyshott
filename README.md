@@ -35,9 +35,9 @@ to be written        </div>
         <div>
     <details> <summary> <img width="30" src="https://i.imgur.com/q1dIG7l.png" /> $\color{#ffe500}{\textsf{ˡᵒᵛᵉᵐᵃⁱˡ}}$ </summary>
         
- @jia-baoyu  @tenmou  @kawaiishot 
+ [fisj](https://github.com/jia-baoyu)  [floatie](https://github.com/tenmou)  [ali](@[kawaiishot ](https://github.com/kawaiishot))
  
- @pattyhamburgs
+[koko](https://github.com/pattyhamburgs)
  
  + ᵐᵒʳᵉ ⁱⁿ ᶠᵒˡˡᵒʷⁱⁿᵍ ‎‎ ‎ ‎ 
 ‎ ‎ ‎ 
