@@ -39,7 +39,7 @@ to be written
         <div>
         <details> <summary> <img width="30" src="https://i.imgur.com/BgoY8eB.png" /> $\color{#ffe500}{\textsf{ˡⁱⁿᵏˢ}}$ </summary>
 
-[rentry](https://rentry.co/wishyouwerestalkingme) [[linktree](https://linktr.ee/gpoke)
+[rentry](https://rentry.co/wishyouwerestalkingme) [linktree](https://linktr.ee/gpoke)
 
 [spamfollow](https://github.com/marikinonline4) [atabook](https://kinginyellow.atabook.org)
             </div>
